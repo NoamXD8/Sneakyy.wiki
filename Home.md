@@ -1,6 +1,6 @@
 Welcome to the Sneakyy wiki! <br>
 🟢 : Connexion, Inscription, Déconnexion, Affichage <br>
-🟠 : Ajout au panier, confirmation commande<br>
+🟠 : Ajout au panier, confirmation commande ( voir Issues)<br>
 🔴 : Gérer les stocks dans la BDD<br>
 
 🚧 🔜 : Affichage des stocks en fonction de la paire et de la taille, barre de recherche fonctionnelle, ajout d'un avis, ajout d'articles en favoris.
