@@ -7,6 +7,6 @@ Welcome to the Sneakyy wiki! <br>
 
 22/04/2023
 
-🟢 : Connexion, Inscription, Déconnexion, Suppression, Modification, Affichage, confirmation commande, Gérer les stocks dans la BDD, Ajout en favori  <br>
+🟢 : Connexion, Inscription, Déconnexion, Suppression, Modification, Affichage, confirmation commande, Gérer les stocks dans la BDD, Ajout en favori, recherche, achat de plusieurs sneakers <br>
 🟠 : Ajout au panier( voir Issues)<br>
 🔴 : <br>
